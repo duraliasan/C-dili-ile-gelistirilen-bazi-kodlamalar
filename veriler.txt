@@ -1,0 +1,11 @@
+12345 Ali Veli
+Matematik MAT101 85.5
+Fizik FIZ101 78.0
+Kimya KIM101 92.0
+67890 Ayşe Yılmaz
+Matematik MAT101 88.0
+Fizik FIZ101 74.5
+Biyoloji BIO101 81.5
+54321 Mehmet Can
+Matematik MAT101 90.5
+Fizik FIZ101 67.0
